@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LabAssignment 4", "LabAssignment 4.csproj", "{CE5F3739-0584-4292-94B0-8C10088423A4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		q1.cs = q1.cs
+		q10.cs = q10.cs
+		q2.cs = q2.cs
+		q3.cs = q3.cs
+		q4.cs = q4.cs
+		q5.cs = q5.cs
+		q6.cs = q6.cs
+		q7.cs = q7.cs
+		q8.cs = q8.cs
+		q9.cs = q9.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE5F3739-0584-4292-94B0-8C10088423A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE5F3739-0584-4292-94B0-8C10088423A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE5F3739-0584-4292-94B0-8C10088423A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE5F3739-0584-4292-94B0-8C10088423A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1F9C652-2440-4D69-88DC-A3FF0786EF24}
+	EndGlobalSection
+EndGlobal
